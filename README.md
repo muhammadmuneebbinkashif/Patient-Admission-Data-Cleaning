@@ -57,7 +57,3 @@ I checked the cleaned file against the raw file and found issues I have not fixe
 - Treatment outcome by medication and comorbidity count
 - Vitals (systolic, diastolic, heart rate, HbA1c) by diagnosis
 
-## Files
-
-- `data/raw/Patients_admissions_raw.csv`: original data with all problems intact
-- `data/cleaned/Patients_admissions_Cleaned_Data.xlsx`: cleaned data
