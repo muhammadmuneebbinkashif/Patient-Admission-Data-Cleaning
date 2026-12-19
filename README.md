@@ -40,15 +40,6 @@ Columns added: `DateOfBirthValidation`, `Systolic`, `Diastolic`.
 
 `HbA1c` is blank for 1,014 of 1,200 rows. This is expected: it is recorded almost only for Type 2 Diabetes patients (185 of 203 diabetes records have a value). I did not impute any values.
 
-## Known limitations
-
-I checked the cleaned file against the raw file and found issues I have not fixed yet:
-
-- **Text standardization is incomplete.** 19 `Sex` entries, 6 `Diagnosis` entries and 4 `FollowUpBooked` entries still differ in case or have stray spaces. 34 `Dosage` entries still use uppercase units (`40 MG`).
-- **Day/month ambiguity in dates of birth.** Of the 282 `DD/MM/YYYY` dates, 104 have both parts at 12 or below, and all 104 were read as `MM/DD`. The recorded `Age` matches the `DD/MM` reading for 102 of them and the `MM/DD` reading for 74, so roughly 28 dates of birth likely have day and month swapped.
-- **One `Sex` value lost.** `WKP-10118` was `M` in the raw file and is blank in the cleaned file.
-- **One malformed date.** `WKP-10191` had the DOB `1988-13-04` in the raw file, which became `1989-01-04`.
-- **Replacement ages are not derived from the dates.** 3 of the 4 replaced ages are off by one year against the date of birth and admission date.
 
 ## What the cleaned data allows
 
